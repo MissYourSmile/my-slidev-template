@@ -1,0 +1,86 @@
+@font-face {
+    font-family: "MySans";
+    src: url("/fonts/YRDZST-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "MySans";
+    src: url("/fonts/YRDZST-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "MyMono";
+    src: url("/fonts/FiraCodeNerdFont-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "MyMono";
+    src: url("/fonts/FiraCodeNerdFont-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    color-scheme: light;
+}
+
+html.dark {
+    color-scheme: dark;
+}
+
+#slide-content h1 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+#slide-content h2 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+#slide-content h3 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+#slide-content h4 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+#slide-content h5 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+#slide-content h6 {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+#slide-content p,
+#slide-content li {
+    font-size: 16px;
+}
+
+#slide-content :not(pre) > code {
+    font-size: 0.9em;
+}
+
+#slide-content pre code {
+    font-size: 16px;
+}
+
+#slide-content blockquote {
+    font-size: 0.95rem;
+}
