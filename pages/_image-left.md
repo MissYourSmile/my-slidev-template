@@ -1,6 +1,6 @@
 ---
 layout: image-left
-image: pages/assets/image-lr.svg
+image: /assets/image-lr.svg
 ---
 
 # image-left
