@@ -1,5 +1,9 @@
 # 我的 Slidev 模版
 
+在线预览：<https://missyoursmile.github.io/my-slidev-template/>
+
+[![Deploy to GitHub Pages](https://github.com/MissYourSmile/my-slidev-template/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/MissYourSmile/my-slidev-template/actions/workflows/deploy-pages.yml)
+
 ## Quick start
 
 **环境要求**：Node.js 24（与 Netlify 部署环境一致）、pnpm（仓库使用 `pnpm-lock.yaml`）。
@@ -48,3 +52,15 @@ pnpm export
 - [Image Left](pages/_image-left.md)
 - [Image Right](pages/_image-right.md)
 - [Center](pages/_center.md)
+
+## 部署
+
+推送到 `main` 后，[deploy-pages.yml](.github/workflows/deploy-pages.yml) 会自动构建并发布到 GitHub Pages：
+
+- 访问地址：<https://missyoursmile.github.io/my-slidev-template/>
+- 构建命令：`pnpm exec slidev build --base "/my-slidev-template/"`，产物在 `dist/`
+- 也支持在 Actions 页面手动触发（`workflow_dispatch`）
+
+首次部署前需在仓库 **Settings → Pages → Build and deployment** 中把 Source 设为 **GitHub Actions**。
+
+如果仓库改名、迁移到 `<owner>.github.io` 仓库或绑定自定义域名，`--base` 需要相应调整（用户主页仓库应为 `/`）。
